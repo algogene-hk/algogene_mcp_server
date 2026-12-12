@@ -1,0 +1,3 @@
+# Installed from PyPI by Smithery/Docker builds; source distribution ships the server code.
+# Requires v0.1.9+ (env-var config + console entry point).
+algogene-mcp-server>=0.1.9

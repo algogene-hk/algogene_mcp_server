@@ -1,0 +1,35 @@
+# Smithery build config — drop in repo root
+# Requires v0.1.9 (env vars). Smithery validates the build automatically.
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    title: ALGOGENE MCP Server
+    description: Connect to ALGOGENE quant trading cloud (algogene.com)
+    properties:
+      algogeneUser:
+        type: string
+        title: ALGOGENE User ID
+        description: Your ALGOGENE user ID
+      algogeneApiKey:
+        type: string
+        title: ALGOGENE API Key
+        description: Your ALGOGENE API key from algogene.com
+      baseUrl:
+        type: string
+        title: Base URL
+        description: ALGOGENE REST base URL (leave default)
+        default: https://algogene.com/rest
+    required:
+      - algogeneUser
+      - algogeneApiKey
+  commandFunction: |-
+    (config) => ({
+      command: 'python',
+      args: ['-m', 'algogene_mcp_server.main'],
+      env: {
+        ALGOGENE_USER: config.algogeneUser,
+        ALGOGENE_API_KEY: config.algogeneApiKey,
+        ALGOGENE_BASE_URL: config.baseUrl || 'https://algogene.com/rest'
+      }
+    })

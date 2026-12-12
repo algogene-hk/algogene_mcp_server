@@ -1,0 +1,22 @@
+{
+  "name": "algogene",
+  "description": "ALGOGENE quant trading MCP tools — market/economic data, cloud backtesting on 20+ yrs tick data, portfolio optimization, order execution across 30+ brokers (IBKR, Binance, MetaTrader, OANDA).",
+  "version": "0.1.9",
+  "author": {
+    "name": "ALGOGENE FINANCIAL TECHNOLOGY COMPANY LIMITED",
+    "email": "support@algogene.com"
+  },
+  "homepage": "https://algogene.com",
+  "license": "MIT",
+  "keywords": ["quant", "trading", "backtest", "finance", "mcp", "algogene"],
+  "mcpServers": {
+    "algogene": {
+      "command": "python",
+      "args": ["-m", "algogene_mcp_server.main"],
+      "env": {
+        "ALGOGENE_USER": "${ALGOGENE_USER}",
+        "ALGOGENE_API_KEY": "${ALGOGENE_API_KEY}"
+      }
+    }
+  }
+}
