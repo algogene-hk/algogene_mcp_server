@@ -1,5 +1,9 @@
 # ALGOGENE MCP Server
 
+<p align="center">
+  <img src="assets/logo.png" alt="ALGOGENE logo" width="120" />
+</p>
+
 [![PyPI](https://img.shields.io/pypi/v/algogene-mcp-server)](https://pypi.org/project/algogene-mcp-server/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://pypi.org/project/algogene-mcp-server/)
